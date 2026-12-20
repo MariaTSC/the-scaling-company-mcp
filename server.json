@@ -3,14 +3,14 @@
   "name": "io.github.MariaTSC/the-scaling-company-mcp",
   "title": "The Scaling Company MCP Server",
   "description": "Read-only services, service areas, FAQs and contact info for The Scaling Company.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://thescalingcompany.co",
   "icons": [
     {
-      "src": "https://thescalingcompany.co/brand/TSC_favicon_512px.png",
+      "src": "https://raw.githubusercontent.com/MariaTSC/the-scaling-company-mcp/main/icon.png",
       "mimeType": "image/png",
       "sizes": [
-        "512x512"
+        "256x256"
       ]
     }
   ],
