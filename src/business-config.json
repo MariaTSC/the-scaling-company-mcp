@@ -1,0 +1,710 @@
+{
+  "schemaVersion": "1.0",
+  "lastVerified": "2026-12-19",
+  "workerUrl": "https://the-scaling-company-mcp.thescalingcompany.workers.dev",
+  "company": {
+    "name": "The Scaling Company",
+    "legalName": "The Scaling Company LLC",
+    "tagline": "Business Growth Architects",
+    "description": "The Scaling Company, Business Growth Architects, is a business growth consulting firm for founders and owners, serving Montana, Florida, Alberta and beyond. It helps owners sharpen strategy, fill the sales pipeline, strengthen marketing, tighten operations and build a team they can trust, then stays and carries out the plan alongside them.",
+    "shortDescription": "Business growth consulting firm that builds your strategy, sales team, systems and marketing with you and stays until your business runs without you.",
+    "entityType": "Montana limited liability company",
+    "foundingDate": "2026",
+    "website": "https://thescalingcompany.co",
+    "logo": "https://thescalingcompany.co/brand/TSC_favicon_512px.png",
+    "founders": [
+      {
+        "name": "Ron Aitkens",
+        "title": "CEO and Co-Founder",
+        "url": "https://thescalingcompany.co/team/ron-aitkens"
+      },
+      {
+        "name": "Maria Indenbosch",
+        "title": "COO and Co-Founder",
+        "url": "https://thescalingcompany.co/team/maria-indenbosch"
+      },
+      {
+        "name": "Shawn Indenbosch",
+        "title": "CMO and Co-Founder",
+        "url": "https://thescalingcompany.co/team/shawn-indenbosch"
+      }
+    ],
+    "idealClient": "Owners of established companies, usually earning $350,000 to $5 million a year with 10 to 250 people, who are still in every decision and ready to change that.",
+    "industries": [
+      "Trades and home services",
+      "Hotels and hospitality",
+      "Ministries and nonprofits",
+      "Speakers, coaches and expert-led brands",
+      "Real estate and development",
+      "Family businesses"
+    ],
+    "industriesUrl": "https://thescalingcompany.co/industries"
+  },
+  "contact": {
+    "contactUrl": "https://thescalingcompany.co/contact",
+    "bookingUrl": "https://thescalingcompany.co/contact",
+    "bookingNote": "Book a free 30-minute Growth Accelerator Session at https://thescalingcompany.co/contact or https://thescalingcompany.co/growth-accelerator-session. A real person answers, and a real person reads every message and replies within one business day.",
+    "phone": "+1 (406) 607-2981",
+    "phones": [
+      {
+        "region": "Montana",
+        "phone": "+1 (406) 607-2981",
+        "tel": "+14066072981"
+      },
+      {
+        "region": "Alberta, Calgary and Lethbridge",
+        "phone": "+1 (403) 360-2842",
+        "tel": "+14033602842"
+      },
+      {
+        "region": "Florida, Tampa Bay",
+        "phone": "+1 (727) 306-1246",
+        "tel": "+17273061246"
+      }
+    ],
+    "email": "sales@thescalingcompany.co",
+    "emails": [
+      {
+        "label": "Sales",
+        "email": "sales@thescalingcompany.co"
+      },
+      {
+        "label": "Operations",
+        "email": "ops@thescalingcompany.co"
+      }
+    ],
+    "address": {
+      "street": "704 13th St E, Suite C",
+      "city": "Whitefish",
+      "region": "MT",
+      "postalCode": "59937",
+      "country": "US",
+      "formatted": "704 13th St E, Suite C, Whitefish, MT 59937, US",
+      "type": "Mailing address (listed on the Privacy Policy and Terms of Use pages)"
+    },
+    "hours": null,
+    "hoursNote": "Business hours are not published on the website. The contact page says a real person reads every message and replies within one business day.",
+    "responseTime": "A real person reads every message and replies within one business day."
+  },
+  "brand": {
+    "colors": {
+      "obsidian": "#121212",
+      "cream": "#F9F8F3",
+      "gold": "#E5A93C"
+    },
+    "colorSource": "CSS variables on thescalingcompany.co stylesheet (--obsidian #121212, --cream #F9F8F3, --gold #E5A93C); theme-color #121212",
+    "fonts": {
+      "display": "Marcellus",
+      "body": "Inter"
+    }
+  },
+  "services": [
+    {
+      "name": "Growth Accelerator Session",
+      "summary": "A free 30-minute session with one of the founders. Before the call, the team reviews your online presence; you leave with one to three high-value changes you can make within 30 days, each tied to an expected return.",
+      "typicalScope": "Free. 30 minutes by video call, booked through the online calendar.",
+      "url": "https://thescalingcompany.co/growth-accelerator-session",
+      "category": "Starting point"
+    },
+    {
+      "name": "Business Diagnostics",
+      "summary": "Two full business diagnostics built by Ron Aitkens, CEO: the Founder Baseline Business Diagnostic (160 statements across 20 areas of business and life) and the Business Health Score Diagnostic (30 financial measures and 64 ratings across 16 areas, a score out of 100).",
+      "typicalScope": "$10,000 each, one time, USD. Includes the full assessment, a written report, a results call with Ron, a 72-hour turnaround, and 6-month and 12-month retakes with a 1-hour call each.",
+      "url": "https://thescalingcompany.co/diagnostics",
+      "category": "Diagnostic"
+    },
+    {
+      "name": "Scaling Roadmap (Business Growth Strategy and Execution)",
+      "summary": "A full diagnostic of your business, a written plan with quarterly milestones, and a leadership team that runs on a proven operating system every week.",
+      "typicalScope": "$10,000. Diagnostic of every core function, written strategy with quarterly milestones and a named owner for each priority, weekly scorecard, weekly leadership meeting and quarterly planning built on EOS principles, and coaching while the team puts the plan in place. Guaranteed to identify at least $30,000 in growth opportunities.",
+      "url": "https://thescalingcompany.co/services/business-growth-strategy-execution",
+      "category": "Core service"
+    },
+    {
+      "name": "Sales Acceleration",
+      "summary": "We audit how your company sells today, rebuild the offer and sales process, and recruit and train a commission-based sales team that sells without the owner in every deal.",
+      "typicalScope": "By application only, for B2B companies at $3 million or more in annual revenue. Investment starts at $105,000, plus $5,000 a month and a share of revenue growth above a documented baseline. Optional fractional sales director for an additional $8,000 a month. Backed by the Acceleration Guarantee.",
+      "url": "https://thescalingcompany.co/services/sales-acceleration",
+      "category": "Core service"
+    },
+    {
+      "name": "Marketing and Branding",
+      "summary": "Your brand's voice captured in full, then put to work across your website, search, content and paid advertising, so everything published in your name sounds like you.",
+      "typicalScope": "Brand Identity Kit from $10,000; AI Clone add-on from $15,000 (built after the Brand Identity Kit); Marketing Acceleration System $50,000 plus $5,000 a month for companies at $1.5 million or more in annual revenue; Content Marketing Retainer $5,000 a month once the Scaling Roadmap and Brand Identity Kit are in place.",
+      "url": "https://thescalingcompany.co/services/marketing-branding",
+      "category": "Core service"
+    },
+    {
+      "name": "People and Culture",
+      "summary": "Hiring, retention and leadership systems that hold up as the team grows, so the right people join, stay and lead without the owner managing every detail.",
+      "typicalScope": "Recruitment process, onboarding, retention practices, core values, accountability chart, and leadership development and coaching. Begins inside the Scaling Roadmap. For companies of 10 to 250 employees.",
+      "url": "https://thescalingcompany.co/services/people-culture",
+      "category": "Core service"
+    },
+    {
+      "name": "The Scaling Intensive",
+      "summary": "A 3-day, done-for-you business growth retreat. Fifteen established business owners leave with a Scaling Roadmap, a complete brand identity and voice, professional photos and video, a 90-day content strategy and an AI Chief of Staff.",
+      "typicalScope": "First Scaling Intensive: Calgary, Alberta, February 24 to 26, 2027. Seat $25,000 USD; VIP seat $45,000 USD. Limited to 15 owners.",
+      "url": "https://thescalingcompany.co/the-scaling-intensive",
+      "category": "Event"
+    }
+  ],
+  "engagementsUrl": "https://thescalingcompany.co/engagements",
+  "pricingCurrency": "USD",
+  "serviceAreas": [
+    {
+      "name": "Flathead Valley, Montana",
+      "region": "Montana",
+      "towns": [
+        "Columbia Falls",
+        "Somers",
+        "Polson",
+        "Evergreen",
+        "Martin City"
+      ],
+      "summary": "The Scaling Company, Business Growth Architects, builds the plan with established valley owners earning between $350,000 and $5 million, and runs it beside them, in person. The team meets clients at their place of business anywhere in the valley. Phone 406-607-2981.",
+      "url": "https://thescalingcompany.co/business-growth-consultant-flathead-valley-mt"
+    },
+    {
+      "name": "Whitefish, Montana",
+      "region": "Montana",
+      "towns": [
+        "Whitefish"
+      ],
+      "summary": "Whitefish hotel, design firm and boutique owners grow with The Scaling Company, Business Growth Architects, building sales, systems and AI tools alongside them, in person. The mailing address is in Whitefish.",
+      "url": "https://thescalingcompany.co/business-growth-consultant-whitefish-mt"
+    },
+    {
+      "name": "Kalispell, Montana",
+      "region": "Montana",
+      "towns": [
+        "Kalispell"
+      ],
+      "summary": "Kalispell owners grow sales beyond the valley with a commission sales team, a playbook built from how they win and AI for the busywork, built beside them.",
+      "url": "https://thescalingcompany.co/business-growth-consultant-kalispell-mt"
+    },
+    {
+      "name": "Bigfork, Montana",
+      "region": "Montana",
+      "towns": [
+        "Bigfork",
+        "Ferndale",
+        "Creston"
+      ],
+      "summary": "Bigfork inns, restaurants, galleries and rental hosts turn a strong reputation into steady year-round revenue, with a plan built beside them.",
+      "url": "https://thescalingcompany.co/business-growth-consultant-bigfork-mt"
+    },
+    {
+      "name": "Lakeside and Somers, Montana",
+      "region": "Montana",
+      "towns": [
+        "Lakeside",
+        "Somers",
+        "Rollins"
+      ],
+      "summary": "Lakeside and Somers owners get ready for west shore change: price with confidence, steady the team and be easy to find, with a plan built beside them.",
+      "url": "https://thescalingcompany.co/business-growth-consultant-lakeside-mt"
+    },
+    {
+      "name": "Tampa Bay, Florida",
+      "region": "Florida",
+      "towns": [
+        "Palm Harbor",
+        "Clearwater",
+        "Dunedin",
+        "Safety Harbor",
+        "Tarpon Springs",
+        "St. Petersburg",
+        "Tampa"
+      ],
+      "summary": "Tampa Bay owners turn referrals into a sales system, hire against national employers and stand out, with in-person support from the brand expert based in Palm Harbor. Tampa Bay line 727-306-1246.",
+      "url": "https://thescalingcompany.co/business-growth-consultant-tampa-bay-fl"
+    },
+    {
+      "name": "Calgary, Alberta",
+      "region": "Alberta",
+      "towns": [
+        "Calgary",
+        "Airdrie",
+        "Cochrane",
+        "Okotoks",
+        "Chestermere"
+      ],
+      "summary": "Calgary owners fill open roles, sell across more than one sector and build a leadership team that runs beside them, with a plan built in person. CEO Ron Aitkens lives in Calgary and meets clients at their place of business. Alberta line 403-360-2842.",
+      "url": "https://thescalingcompany.co/business-growth-consultant-calgary-ab"
+    },
+    {
+      "name": "Lethbridge, Alberta",
+      "region": "Alberta",
+      "towns": [
+        "Lethbridge",
+        "Coaldale",
+        "Taber",
+        "Picture Butte",
+        "Raymond",
+        "Fort Macleod"
+      ],
+      "summary": "A hands-on business coach for Lethbridge owners. The team builds sales, hiring and a weekly rhythm with the team and meets Lethbridge clients in person the second week of every month, by video in between. Alberta line 403-360-2842.",
+      "url": "https://thescalingcompany.co/business-growth-consultant-lethbridge-ab"
+    },
+    {
+      "name": "Remote: United States, Canada and Europe",
+      "region": "Remote",
+      "towns": [],
+      "summary": "Beyond the in-person markets, The Scaling Company works with companies across the United States, Canada and Europe remotely.",
+      "url": "https://thescalingcompany.co/services/business-growth-strategy-execution"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What does a business growth consultant do?",
+      "answer": "A business growth consultant finds what is holding your company back and builds the plan and systems to fix it. The Scaling Company also stays to carry out the work with your team, across strategy, sales, marketing, operations and people.",
+      "category": "About",
+      "sourceUrl": "https://thescalingcompany.co/"
+    },
+    {
+      "question": "What does The Scaling Company do?",
+      "answer": "The Scaling Company helps established business owners grow through four service areas: growth strategy and execution, sales acceleration, marketing and branding, and people and culture. It builds a written Scaling Roadmap for each client and then helps carry it out.",
+      "category": "About",
+      "sourceUrl": "https://thescalingcompany.co/about"
+    },
+    {
+      "question": "Who founded The Scaling Company?",
+      "answer": "The Scaling Company was founded by Ron Aitkens (CEO), Maria Indenbosch (COO and Co-Founder) and Shawn Indenbosch (CMO). Ron built a Western Canadian group of companies to more than 300 employees and salespeople, Maria has built companies and nonprofits across hospitality, subscription products and corporate gifting, and Shawn has built trades, property care and real estate businesses.",
+      "category": "About",
+      "sourceUrl": "https://thescalingcompany.co/about"
+    },
+    {
+      "question": "How is a scaling company different from a business consultant?",
+      "answer": "A business consultant usually delivers a plan and leaves the work to the owner. The Scaling Company builds the plan and then stays to put it in place, working alongside the owner or the owner's existing team.",
+      "category": "About",
+      "sourceUrl": "https://thescalingcompany.co/about"
+    },
+    {
+      "question": "What is the difference between a business coach and a business consultant?",
+      "answer": "A coach helps you think and decide, and a consultant usually hands you a report. We do both and then build the work with your team, so the plan runs in your business. You keep the decisions, and we come alongside you every week to turn them into results.",
+      "category": "About",
+      "sourceUrl": "https://thescalingcompany.co/business-growth-consultant-lethbridge-ab"
+    },
+    {
+      "question": "Is The Scaling Company a marketing agency?",
+      "answer": "No. The Scaling Company is a scaling firm, and marketing is one of its four service areas. The founders diagnose the whole business, build the plan and carry it out directly or alongside the client's existing team.",
+      "category": "About",
+      "sourceUrl": "https://thescalingcompany.co/about"
+    },
+    {
+      "question": "Who is The Scaling Company a good fit for?",
+      "answer": "Owners of established companies, usually earning $350,000 to $5 million a year with 10 to 250 people, who are ready to invest in growth. Clients include trades and home service companies, hotels, coaches and speakers, real estate businesses and ministries. The Sales Acceleration System is available by application for companies earning $3 million or more.",
+      "category": "Fit",
+      "sourceUrl": "https://thescalingcompany.co/about"
+    },
+    {
+      "question": "Who is not a good fit?",
+      "answer": "Businesses that are not yet earning steady revenue, and owners who want a plan but are not ready to do the work of putting it in place.",
+      "category": "Fit",
+      "sourceUrl": "https://thescalingcompany.co/growth-accelerator-session"
+    },
+    {
+      "question": "Will we be working with AI instead of people?",
+      "answer": "No. You work directly with our partners. We use AI to make the work faster, and a person reviews every recommendation and every piece of content.",
+      "category": "How we work",
+      "sourceUrl": "https://thescalingcompany.co/"
+    },
+    {
+      "question": "How does The Scaling Company use AI?",
+      "answer": "The Scaling Company uses AI for research, automated follow-up, AI sales agents and faster content production. The founders built companies before these tools existed, so they apply AI to proven business methods and keep the in-person relationships clients value most.",
+      "category": "How we work",
+      "sourceUrl": "https://thescalingcompany.co/about"
+    },
+    {
+      "question": "Do you replace my team or work with them?",
+      "answer": "Either. We always start with strategy, then we carry out the work for you or alongside your existing team.",
+      "category": "How we work",
+      "sourceUrl": "https://thescalingcompany.co/"
+    },
+    {
+      "question": "Do you just advise, or do you do the work?",
+      "answer": "We do the work with you. We build the sales process, run the marketing, help you hire and keep a weekly leadership rhythm going beside your team. You set the direction and make the decisions, and we come alongside you every week so the plan turns into results you can see.",
+      "category": "How we work",
+      "sourceUrl": "https://thescalingcompany.co/business-growth-consultant-flathead-valley-mt"
+    },
+    {
+      "question": "Is The Scaling Company a faith-based business?",
+      "answer": "The founders are Christians, and their faith shapes how they run the company and how they treat clients, partners and team members. Clients do not need to share their faith to work with them.",
+      "category": "About",
+      "sourceUrl": "https://thescalingcompany.co/about"
+    },
+    {
+      "question": "How do I get started with The Scaling Company?",
+      "answer": "Book a free 30-minute Growth Accelerator Session. The team reviews your online presence before the call, and you leave with one to three changes you can make within 30 days.",
+      "category": "Getting started",
+      "sourceUrl": "https://thescalingcompany.co/about"
+    },
+    {
+      "question": "Do I have to start with the free session?",
+      "answer": "No. You can start with the free Growth Accelerator Session, which is how we decide together whether we are the right fit and costs you nothing. Or you can buy a $10,000 diagnostic directly, either the Founder Baseline Business Diagnostic or the Business Health Score Diagnostic.",
+      "category": "Getting started",
+      "sourceUrl": "https://thescalingcompany.co/engagements"
+    },
+    {
+      "question": "Is the Growth Accelerator Session really free?",
+      "answer": "Yes. It costs nothing, and you keep the changes we recommend whether or not we ever work together.",
+      "category": "Getting started",
+      "sourceUrl": "https://thescalingcompany.co/growth-accelerator-session"
+    },
+    {
+      "question": "How long is the session and how does it run?",
+      "answer": "It is 30 minutes by video call, booked through our online calendar. You get a confirmation with the link as soon as you pick a time.",
+      "category": "Getting started",
+      "sourceUrl": "https://thescalingcompany.co/growth-accelerator-session"
+    },
+    {
+      "question": "What should I have ready?",
+      "answer": "Your website address and a rough idea of your annual revenue and team size. We do the rest of the review before the call.",
+      "category": "Getting started",
+      "sourceUrl": "https://thescalingcompany.co/growth-accelerator-session"
+    },
+    {
+      "question": "Will you try to sell me something?",
+      "answer": "If we think we can help, we will tell you what the next step is and what it costs. If we cannot help, we will tell you that too.",
+      "category": "Getting started",
+      "sourceUrl": "https://thescalingcompany.co/growth-accelerator-session"
+    },
+    {
+      "question": "How much does The Scaling Company cost?",
+      "answer": "The first 30-minute Growth Accelerator Session is free. The Scaling Roadmap is $10,000. Every engagement and price is listed on our Engagements page.",
+      "category": "Pricing",
+      "sourceUrl": "https://thescalingcompany.co/"
+    },
+    {
+      "question": "Are your prices in US or Canadian dollars?",
+      "answer": "All prices are in US dollars.",
+      "category": "Pricing",
+      "sourceUrl": "https://thescalingcompany.co/engagements"
+    },
+    {
+      "question": "What is a Scaling Roadmap?",
+      "answer": "A full diagnostic of your business followed by a written strategy with quarterly milestones and a named owner for each priority. It costs $10,000 and is where most engagements with The Scaling Company begin.",
+      "category": "Pricing",
+      "sourceUrl": "https://thescalingcompany.co/services/business-growth-strategy-execution"
+    },
+    {
+      "question": "What are the two business diagnostics?",
+      "answer": "The Founder Baseline Business Diagnostic uses 160 statements across 20 areas of business and life. The Business Health Score Diagnostic uses 30 financial measures and 64 ratings across 16 areas to produce a score out of 100. Both were built by Ron Aitkens, CEO of The Scaling Company.",
+      "category": "Pricing",
+      "sourceUrl": "https://thescalingcompany.co/diagnostics"
+    },
+    {
+      "question": "How much do the diagnostics cost?",
+      "answer": "Each diagnostic is $10,000, one time, in US dollars.",
+      "category": "Pricing",
+      "sourceUrl": "https://thescalingcompany.co/diagnostics"
+    },
+    {
+      "question": "What is included with each diagnostic?",
+      "answer": "Each one includes the full assessment, a written report, a results call with Ron Aitkens, a 72-hour turnaround, a 6-month retake with a 1-hour call and a 12-month retake with a 1-hour call.",
+      "category": "Pricing",
+      "sourceUrl": "https://thescalingcompany.co/diagnostics"
+    },
+    {
+      "question": "Are the Founder Snapshot and the Business Growth Assessment still free?",
+      "answer": "Yes. The Founder Snapshot and the Business Growth Assessment, formerly the Business Health Check, are free and stay free.",
+      "category": "Pricing",
+      "sourceUrl": "https://thescalingcompany.co/diagnostics"
+    },
+    {
+      "question": "What is a Brand Identity Kit?",
+      "answer": "A documented version of how your brand speaks: voice, messaging, story, customer personas and copy guidelines, plus a library of templates built from them. It starts at $10,000.",
+      "category": "Services",
+      "sourceUrl": "https://thescalingcompany.co/services/marketing-branding"
+    },
+    {
+      "question": "Does the Brand Identity Kit include an AI clone?",
+      "answer": "No. An AI clone is a separate add-on that starts at $15,000, and it works best once your Brand Identity Kit is done.",
+      "category": "Services",
+      "sourceUrl": "https://thescalingcompany.co/services/marketing-branding"
+    },
+    {
+      "question": "What is an AI clone?",
+      "answer": "An AI model trained on your expertise and voice that can answer questions, draft content or support customers in a way that sounds like you, with your team reviewing its work.",
+      "category": "Services",
+      "sourceUrl": "https://thescalingcompany.co/services/marketing-branding"
+    },
+    {
+      "question": "Will our content be written by AI?",
+      "answer": "Your content is written in your voice and reviewed by a person before it goes out.",
+      "category": "Services",
+      "sourceUrl": "https://thescalingcompany.co/services/marketing-branding"
+    },
+    {
+      "question": "Can we buy the Content Marketing Retainer on its own?",
+      "answer": "No. It requires the Scaling Roadmap and the Brand Identity Kit first, because the content is built on both.",
+      "category": "Services",
+      "sourceUrl": "https://thescalingcompany.co/services/marketing-branding"
+    },
+    {
+      "question": "Why do I have to apply?",
+      "answer": "This system only works for companies with enough revenue, margin and demand to support a full sales team. We would rather turn down a deal than sell one that will not pay off for you.",
+      "category": "Services",
+      "sourceUrl": "https://thescalingcompany.co/services/sales-acceleration"
+    },
+    {
+      "question": "Why is the Sales Acceleration System by application?",
+      "answer": "It only pays off for companies with enough revenue, margin and demand to support a full sales team, so we review every company before we accept it.",
+      "category": "Services",
+      "sourceUrl": "https://thescalingcompany.co/engagements"
+    },
+    {
+      "question": "Do the salespeople work for us or for you?",
+      "answer": "They work on commission for your company. We recruit and train them. If you want someone to manage them day to day, our fractional sales director does it for an additional $8,000 a month and reports to you weekly.",
+      "category": "Services",
+      "sourceUrl": "https://thescalingcompany.co/services/sales-acceleration"
+    },
+    {
+      "question": "How does the revenue share work?",
+      "answer": "You pay a share of revenue growth above the documented baseline we agree on before we start. The share is set by industry and margin in your agreement. If revenue does not grow past the baseline, you pay no share.",
+      "category": "Services",
+      "sourceUrl": "https://thescalingcompany.co/services/sales-acceleration"
+    },
+    {
+      "question": "Can you work with our current salespeople?",
+      "answer": "Yes. We start with the people you have and add hires only where the plan shows a gap.",
+      "category": "Services",
+      "sourceUrl": "https://thescalingcompany.co/services/sales-acceleration"
+    },
+    {
+      "question": "Do you use EOS?",
+      "answer": "We build leadership teams on EOS principles: a clear vision, a weekly scorecard, quarterly priorities and a weekly leadership meeting. Maria Indenbosch has installed EOS® in six companies she led or supported as a contractor, and when a client wants full EOS implementation, we bring in a Certified EOS Implementer we partner with.",
+      "category": "Services",
+      "sourceUrl": "https://thescalingcompany.co/services/business-growth-strategy-execution"
+    },
+    {
+      "question": "What if my team is already stretched?",
+      "answer": "That is where most clients start. The plan limits each quarter to a small number of priorities, and our coaching keeps the workload realistic.",
+      "category": "Services",
+      "sourceUrl": "https://thescalingcompany.co/services/business-growth-strategy-execution"
+    },
+    {
+      "question": "Where does people and culture work start?",
+      "answer": "Inside the Scaling Roadmap. The diagnostic shows which hiring, retention or leadership gaps are costing you the most, so the work starts there.",
+      "category": "Services",
+      "sourceUrl": "https://thescalingcompany.co/services/people-culture"
+    },
+    {
+      "question": "Do you offer executive coaching?",
+      "answer": "Yes. Our CEO, Ron Aitkens, and our COO and Co-Founder, Maria Indenbosch, a Certified Professional Coach, coach owners and leadership teams as part of our engagements.",
+      "category": "Services",
+      "sourceUrl": "https://thescalingcompany.co/services/people-culture"
+    },
+    {
+      "question": "How do you measure culture?",
+      "answer": "With numbers your team can track, such as turnover, time to hire and the share of new hires still with you after a year.",
+      "category": "Services",
+      "sourceUrl": "https://thescalingcompany.co/services/people-culture"
+    },
+    {
+      "question": "Do you work with family businesses?",
+      "answer": "Yes, often. We help separate family roles from business roles where that is needed, which is usually the hardest part.",
+      "category": "Services",
+      "sourceUrl": "https://thescalingcompany.co/services/people-culture"
+    },
+    {
+      "question": "What do I own when the engagement ends?",
+      "answer": "Everything we build for you, including your brand voice library and your AI content system.",
+      "category": "Guarantee and terms",
+      "sourceUrl": "https://thescalingcompany.co/engagements"
+    },
+    {
+      "question": "Do you offer refunds?",
+      "answer": "No. All purchases are final. You can transfer a diagnostic, a Scaling Roadmap or an event seat to another person once, or postpone it once. A diagnostic or Scaling Roadmap can be postponed for up to 12 months. An event seat can be transferred up to 14 days before the event or postponed to a future date of the same event within 24 months. Instead of refunds, we guarantee our work: we fix any deliverable that does not match your agreement, we keep working until your Roadmap shows at least three times its fee in growth opportunities, and on the Acceleration Systems we keep working with no monthly fee until you reach the growth target in your agreement, when your team does its part.",
+      "category": "Guarantee and terms",
+      "sourceUrl": "https://thescalingcompany.co/engagements"
+    },
+    {
+      "question": "What does The Scaling Company guarantee?",
+      "answer": "The Scaling Company guarantees its work on every engagement and fixes anything that does not match the signed scope at no cost. The Scaling Roadmap is guaranteed to identify at least $30,000 in growth opportunities, three times its fee. The Marketing and Sales Acceleration Systems carry a growth target written into each agreement, and if the client's team meets its commitments and the target is not reached, The Scaling Company keeps working with no monthly fee for up to six more months.",
+      "category": "Guarantee and terms",
+      "sourceUrl": "https://thescalingcompany.co/engagements"
+    },
+    {
+      "question": "Where is The Scaling Company based?",
+      "answer": "The Scaling Company LLC is registered in Montana. Our team members are in the Flathead Valley, Calgary and Palm Harbor, Florida, we meet Lethbridge clients in person every month, and we work with clients across the United States, Canada and Europe.",
+      "category": "Location",
+      "sourceUrl": "https://thescalingcompany.co/"
+    },
+    {
+      "question": "Where is The Scaling Company located?",
+      "answer": "The Scaling Company LLC is registered in Montana. Its team works from Montana's Flathead Valley, Calgary, Alberta, and Palm Harbor, Florida, and serves clients in the Flathead Valley, Tampa Bay, Calgary, Lethbridge and beyond, meeting in person in those markets and working remotely across North America and Europe.",
+      "category": "Location",
+      "sourceUrl": "https://thescalingcompany.co/about"
+    },
+    {
+      "question": "Do you only work in Kalispell, Calgary, Lethbridge and Tampa?",
+      "answer": "No. We meet clients in person in those markets and work with companies across the United States, Canada and Europe remotely.",
+      "category": "Location",
+      "sourceUrl": "https://thescalingcompany.co/services/business-growth-strategy-execution"
+    },
+    {
+      "question": "Do you meet clients in person in the Flathead Valley?",
+      "answer": "Yes. Our team works across the Flathead Valley and beyond and meets you at your place of business anywhere in the valley, from Columbia Falls and Somers to Polson, Evergreen and Martin City. We build the plan beside you and your team, week by week. Call 406-607-2981.",
+      "category": "Location",
+      "sourceUrl": "https://thescalingcompany.co/business-growth-consultant-flathead-valley-mt"
+    },
+    {
+      "question": "Do you meet clients in person in Calgary?",
+      "answer": "Yes. Our CEO, Ron Aitkens, lives in Calgary and meets you at your place of business across the region, from Airdrie and Cochrane to Okotoks and Chestermere. We build the plan with you in person and stay beside your leadership team in a weekly rhythm. Call 403-360-2842.",
+      "category": "Location",
+      "sourceUrl": "https://thescalingcompany.co/business-growth-consultant-calgary-ab"
+    },
+    {
+      "question": "Do you meet clients in person in Lethbridge?",
+      "answer": "Yes. Our team is in Lethbridge the second week of every month, and we meet by video in between. We come to your place of business, build the plan beside you and your team and keep the weekly follow-through going between visits. Call 403-360-2842 to reserve a day.",
+      "category": "Location",
+      "sourceUrl": "https://thescalingcompany.co/business-growth-consultant-lethbridge-ab"
+    },
+    {
+      "question": "Do you meet clients in person in Tampa Bay?",
+      "answer": "Yes. Our brand expert is based in Palm Harbor and meets clients in Clearwater, Dunedin, Safety Harbor, Tarpon Springs, St. Petersburg and Tampa. We build the plan with you at your place of business and stay beside your team week by week. Our Tampa Bay line is 727-306-1246.",
+      "category": "Location",
+      "sourceUrl": "https://thescalingcompany.co/business-growth-consultant-tampa-bay-fl"
+    },
+    {
+      "question": "Do you work with agriculture and food businesses?",
+      "answer": "Yes. Lethbridge belongs to Canada's Premier Food Corridor, a Southern Alberta network of economic development groups working on agri-food growth. We help producers, processors and the companies that serve them build the sales, hiring and operating capacity to say yes to larger work and deliver it well.",
+      "category": "Industries",
+      "sourceUrl": "https://thescalingcompany.co/business-growth-consultant-lethbridge-ab"
+    },
+    {
+      "question": "Are these client case studies?",
+      "answer": "No. These are companies our founders built and ran themselves. Client case studies are added as clients approve sharing their results.",
+      "category": "Results",
+      "sourceUrl": "https://thescalingcompany.co/case-studies"
+    },
+    {
+      "question": "What is The Scaling Intensive?",
+      "answer": "The Scaling Intensive is a 3-day, done-for-you business growth retreat run by The Scaling Company. Fifteen established business owners leave with a Scaling Roadmap, a complete brand identity and voice, professional photos and video, a 90-day content strategy and an AI Chief of Staff that carries out the work, valued at $77,500.",
+      "category": "Services",
+      "sourceUrl": "https://thescalingcompany.co/the-scaling-intensive"
+    },
+    {
+      "question": "Where and when is The Scaling Intensive?",
+      "answer": "The first Scaling Intensive is in Calgary, Alberta, from February 24 to 26, 2027. A second date is planned for May 2027 in British Columbia wine country.",
+      "category": "Services",
+      "sourceUrl": "https://thescalingcompany.co/the-scaling-intensive"
+    },
+    {
+      "question": "How much does The Scaling Intensive cost?",
+      "answer": "A seat costs $25,000 USD, paid in full, in four payments or with a $5,000 deposit. The VIP seat costs $45,000 USD and adds a private whiteboard day, a private dinner and four quarterly accountability calls with the founders. Every payment is completed before the event.",
+      "category": "Services",
+      "sourceUrl": "https://thescalingcompany.co/the-scaling-intensive"
+    }
+  ],
+  "highlights": [
+    {
+      "text": "90+ years of combined business experience across the three founders.",
+      "sourceUrl": "https://thescalingcompany.co/",
+      "asOf": "Website, retrieved 2026-12-19"
+    },
+    {
+      "text": "400+ employees and salespeople hired, trained and led across the founders' companies.",
+      "sourceUrl": "https://thescalingcompany.co/",
+      "asOf": "Website, retrieved 2026-12-19"
+    },
+    {
+      "text": "10+ industries the founders have built companies in, from real estate and oil and gas to media and home services.",
+      "sourceUrl": "https://thescalingcompany.co/",
+      "asOf": "Website, retrieved 2026-12-19"
+    },
+    {
+      "text": "$2 billion+ in real estate transactions across Ron Aitkens' group of companies.",
+      "sourceUrl": "https://thescalingcompany.co/",
+      "asOf": "Website, retrieved 2026-12-19"
+    },
+    {
+      "text": "The case studies on the website are companies the founders built and ran themselves, not client case studies; client case studies are added as clients approve sharing their results.",
+      "sourceUrl": "https://thescalingcompany.co/case-studies",
+      "asOf": "Website, retrieved 2026-12-19"
+    },
+    {
+      "text": "Maria Indenbosch has installed EOS® in six companies she led or supported as a contractor; when a client wants full EOS implementation, The Scaling Company brings in a Certified EOS Implementer it partners with.",
+      "sourceUrl": "https://thescalingcompany.co/services/business-growth-strategy-execution",
+      "asOf": "Website, retrieved 2026-12-19"
+    }
+  ],
+  "freeResources": [
+    {
+      "name": "Founder Snapshot",
+      "url": "https://thescalingcompany.co/founder-snapshot"
+    },
+    {
+      "name": "Free Business Growth Assessment",
+      "url": "https://thescalingcompany.co/business-growth-assessment"
+    },
+    {
+      "name": "The Business Systems Checklist",
+      "url": "https://thescalingcompany.co/free/business-systems-checklist"
+    },
+    {
+      "name": "The Discovery Call Playbook",
+      "url": "https://thescalingcompany.co/free/discovery-call-playbook"
+    },
+    {
+      "name": "5-Step Follow-Up Templates",
+      "url": "https://thescalingcompany.co/free/follow-up-templates"
+    },
+    {
+      "name": "The SOP Template",
+      "url": "https://thescalingcompany.co/free/sop-template"
+    }
+  ],
+  "keyPages": [
+    {
+      "name": "Home",
+      "url": "https://thescalingcompany.co/"
+    },
+    {
+      "name": "Services",
+      "url": "https://thescalingcompany.co/services"
+    },
+    {
+      "name": "Engagements and Pricing",
+      "url": "https://thescalingcompany.co/engagements"
+    },
+    {
+      "name": "About",
+      "url": "https://thescalingcompany.co/about"
+    },
+    {
+      "name": "Leadership",
+      "url": "https://thescalingcompany.co/leadership"
+    },
+    {
+      "name": "Case Studies",
+      "url": "https://thescalingcompany.co/case-studies"
+    },
+    {
+      "name": "Industries",
+      "url": "https://thescalingcompany.co/industries"
+    },
+    {
+      "name": "Contact / Book a Session",
+      "url": "https://thescalingcompany.co/contact"
+    },
+    {
+      "name": "Our Guarantee",
+      "url": "https://thescalingcompany.co/engagements#our-guarantee"
+    },
+    {
+      "name": "Privacy Policy",
+      "url": "https://thescalingcompany.co/privacy"
+    },
+    {
+      "name": "Terms of Use",
+      "url": "https://thescalingcompany.co/terms"
+    },
+    {
+      "name": "Blog",
+      "url": "https://thescalingcompany.co/blog"
+    }
+  ]
+}

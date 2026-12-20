@@ -1,0 +1,8 @@
+name = "the-scaling-company-mcp"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# Optional: set once the final public URL is known, so llms.txt, server card and OpenAPI use it.
+# [vars]
+# PUBLIC_BASE_URL = "https://the-scaling-company-mcp.<subdomain>.workers.dev"

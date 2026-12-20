@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.MariaTSC/the-scaling-company-mcp",
+  "title": "The Scaling Company MCP Server",
+  "description": "Read-only services, service areas, FAQs and contact info for The Scaling Company.",
+  "version": "1.0.0",
+  "websiteUrl": "https://thescalingcompany.co",
+  "icons": [
+    {
+      "src": "https://thescalingcompany.co/brand/TSC_favicon_512px.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://the-scaling-company-mcp.thescalingcompany.workers.dev/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/MariaTSC/the-scaling-company-mcp",
+    "source": "github"
+  }
+}

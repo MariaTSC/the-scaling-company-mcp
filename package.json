@@ -1,0 +1,18 @@
+{
+  "name": "the-scaling-company-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency Cloudflare Workers remote MCP server, llms.txt and OpenAPI public data feed for The Scaling Company.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "wrangler dev --local --port 8787",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/smoke-test.mjs",
+    "dry-run": "wrangler deploy --dry-run --outdir dist"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "wrangler": "^4.176.0"
+  }
+}
