@@ -61,9 +61,9 @@ for (const p of ["/.well-known/mcp/server-card.json", "/.well-known/mcp.json"]) 
 }
 {
   const r = await get("/api/services"); const j = JSON.parse(r.body);
-  check("GET /api/services", r.status === 200 && j.services.length === 7);
+  check("GET /api/services", r.status === 200 && j.services.length === 8);
   const f = await get("/api/services?q=sales"); const fj = JSON.parse(f.body);
-  check("GET /api/services?q=sales filters", f.status === 200 && fj.services.length >= 1 && fj.services.length < 7);
+  check("GET /api/services?q=sales filters", f.status === 200 && fj.services.length >= 1 && fj.services.length < 8);
 }
 {
   const r = await get("/api/service-areas"); const j = JSON.parse(r.body);

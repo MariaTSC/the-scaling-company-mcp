@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "lastVerified": "2026-12-19",
+  "lastVerified": "2026-12-21",
   "workerUrl": "https://the-scaling-company-mcp.thescalingcompany.workers.dev",
   "company": {
     "name": "The Scaling Company",
@@ -109,30 +109,41 @@
     {
       "name": "Business Diagnostics",
       "summary": "Two full business diagnostics built by Ron Aitkens, CEO: the Founder Baseline Business Diagnostic (160 statements across 20 areas of business and life) and the Business Health Score Diagnostic (30 financial measures and 64 ratings across 16 areas, a score out of 100).",
-      "typicalScope": "$10,000 each, one time, USD. Includes the full assessment, a written report, a results call with Ron, a 72-hour turnaround, and 6-month and 12-month retakes with a 1-hour call each.",
+      "typicalScope": "$10,300 each, one time, USD. Includes the full assessment, a written report, a results call with Ron, a 72-hour turnaround, and 6-month and 12-month retakes with a 1-hour call each.",
       "url": "https://thescalingcompany.co/diagnostics",
       "category": "Diagnostic"
     },
     {
       "name": "Scaling Roadmap (Business Growth Strategy and Execution)",
       "summary": "A full diagnostic of your business, a written plan with quarterly milestones, and a leadership team that runs on a proven operating system every week.",
-      "typicalScope": "$10,000. Diagnostic of every core function, written strategy with quarterly milestones and a named owner for each priority, weekly scorecard, weekly leadership meeting and quarterly planning built on EOS principles, and coaching while the team puts the plan in place. Guaranteed to identify at least $30,000 in growth opportunities.",
+      "typicalScope": "$10,300. Diagnostic of every core function, written strategy with quarterly milestones and a named owner for each priority, weekly scorecard, weekly leadership meeting and quarterly planning built on EOS principles, and coaching while the team puts the plan in place. Guaranteed to identify at least $30,900 in growth opportunities.",
       "url": "https://thescalingcompany.co/services/business-growth-strategy-execution",
       "category": "Core service"
     },
     {
       "name": "Sales Acceleration",
       "summary": "We audit how your company sells today, rebuild the offer and sales process, and recruit and train a commission-based sales team that sells without the owner in every deal.",
-      "typicalScope": "By application only, for B2B companies at $3 million or more in annual revenue. Investment starts at $105,000, plus $5,000 a month and a share of revenue growth above a documented baseline. Optional fractional sales director for an additional $8,000 a month. Backed by the Acceleration Guarantee.",
+      "typicalScope": "By application only, for B2B companies at $3 million or more in annual revenue. Investment starts at $108,150, plus $5,150 a month and a share of revenue growth above a documented baseline. Optional fractional sales director for an additional $8,240 a month. Backed by the Acceleration Guarantee.",
       "url": "https://thescalingcompany.co/services/sales-acceleration",
       "category": "Core service"
     },
     {
       "name": "Marketing and Branding",
       "summary": "Your brand's voice captured in full, then put to work across your website, search, content and paid advertising, so everything published in your name sounds like you.",
-      "typicalScope": "Brand Identity Kit from $10,000; AI Clone add-on from $15,000 (built after the Brand Identity Kit); Marketing Acceleration System $50,000 plus $5,000 a month for companies at $1.5 million or more in annual revenue; Content Marketing Retainer $5,000 a month once the Scaling Roadmap and Brand Identity Kit are in place.",
+      "typicalScope": "Brand Identity Kit from $10,300; AI Clone add-on from $15,450 (built after the Brand Identity Kit); Marketing Acceleration System $51,500 plus $5,150 a month for companies at $1.5 million or more in annual revenue; Content Marketing Retainer $5,150 a month once the Scaling Roadmap and Brand Identity Kit are in place.",
       "url": "https://thescalingcompany.co/services/marketing-branding",
       "category": "Core service"
+    },
+    {
+      "name": "Answer Engine Optimization and AI Search Setup",
+      "summary": "We find out what ChatGPT, Perplexity, Gemini and Google AI say about your business today, fix the facts they read on your website, listings and the sites they trust, and get you ready for AI agents that now book on a buyer's behalf, so the answer your buyer gets matches the business you actually run. Two options: MCP Server Setup and Full AEO and MCP Setup.",
+      "typicalScope": "MCP Server Setup: $5,150 setup (one time, USD) plus $515 a month for ongoing care. Includes a custom MCP server hosted on Cloudflare, llms.txt and llms-full.txt, a public data feed (OpenAPI), a verified set of facts approved by you, and submissions to free AI and MCP directories. Checkout: https://link.fastpaydirect.com/payment-link/6b297807a17ab0498e0581f3. Full AEO and MCP Setup: $8,240 setup (one time, USD) plus $1,236 a month for ongoing care. Includes everything in MCP Server Setup, plus an AI visibility baseline with a written report, structured data (JSON-LD schema) on your website, FAQ and quotable answer blocks and AEO updates on core pages, and Google Business Profile, Bing Places, Apple Business Connect and ChatGPT business profile checks and corrections, with name, address and phone made consistent across the main industry directories. Checkout: https://link.fastpaydirect.com/payment-link/6b297821a17ab0498e0581f7. The first month is billed at checkout. Ongoing care is month to month after a 3-month minimum. Paid directory listings are not included. Live within 30 days of receiving your facts. You own every account, file and listing we set up. For owners of established businesses earning $350K to $5M a year.",
+      "url": "https://thescalingcompany.co/services/answer-engine-optimization",
+      "category": "Core service",
+      "checkout": {
+        "MCP Server Setup": "https://link.fastpaydirect.com/payment-link/6b297807a17ab0498e0581f3",
+        "Full AEO and MCP Setup": "https://link.fastpaydirect.com/payment-link/6b297821a17ab0498e0581f7"
+      }
     },
     {
       "name": "People and Culture",
@@ -144,7 +155,7 @@
     {
       "name": "The Scaling Intensive",
       "summary": "A 3-day, done-for-you business growth retreat. Fifteen established business owners leave with a Scaling Roadmap, a complete brand identity and voice, professional photos and video, a 90-day content strategy and an AI Chief of Staff.",
-      "typicalScope": "First Scaling Intensive: Calgary, Alberta, February 24 to 26, 2027. Seat $25,000 USD; VIP seat $45,000 USD. Limited to 15 owners.",
+      "typicalScope": "First Scaling Intensive: Calgary, Alberta, February 24 to 26, 2027. Seat $25,750 USD; VIP seat $46,350 USD. Limited to 15 owners.",
       "url": "https://thescalingcompany.co/the-scaling-intensive",
       "category": "Event"
     }
@@ -342,7 +353,7 @@
     },
     {
       "question": "Do I have to start with the free session?",
-      "answer": "No. You can start with the free Growth Accelerator Session, which is how we decide together whether we are the right fit and costs you nothing. Or you can buy a $10,000 diagnostic directly, either the Founder Baseline Business Diagnostic or the Business Health Score Diagnostic.",
+      "answer": "No. You can start with the free Growth Accelerator Session, which is how we decide together whether we are the right fit and costs you nothing. Or you can buy a $10,300 diagnostic directly, either the Founder Baseline Business Diagnostic or the Business Health Score Diagnostic.",
       "category": "Getting started",
       "sourceUrl": "https://thescalingcompany.co/engagements"
     },
@@ -372,7 +383,7 @@
     },
     {
       "question": "How much does The Scaling Company cost?",
-      "answer": "The first 30-minute Growth Accelerator Session is free. The Scaling Roadmap is $10,000. Every engagement and price is listed on our Engagements page.",
+      "answer": "The first 30-minute Growth Accelerator Session is free. The Scaling Roadmap is $10,300. Every engagement and price is listed on our Engagements page.",
       "category": "Pricing",
       "sourceUrl": "https://thescalingcompany.co/"
     },
@@ -384,7 +395,7 @@
     },
     {
       "question": "What is a Scaling Roadmap?",
-      "answer": "A full diagnostic of your business followed by a written strategy with quarterly milestones and a named owner for each priority. It costs $10,000 and is where most engagements with The Scaling Company begin.",
+      "answer": "A full diagnostic of your business followed by a written strategy with quarterly milestones and a named owner for each priority. It costs $10,300 and is where most engagements with The Scaling Company begin.",
       "category": "Pricing",
       "sourceUrl": "https://thescalingcompany.co/services/business-growth-strategy-execution"
     },
@@ -396,7 +407,7 @@
     },
     {
       "question": "How much do the diagnostics cost?",
-      "answer": "Each diagnostic is $10,000, one time, in US dollars.",
+      "answer": "Each diagnostic is $10,300, one time, in US dollars.",
       "category": "Pricing",
       "sourceUrl": "https://thescalingcompany.co/diagnostics"
     },
@@ -414,13 +425,13 @@
     },
     {
       "question": "What is a Brand Identity Kit?",
-      "answer": "A documented version of how your brand speaks: voice, messaging, story, customer personas and copy guidelines, plus a library of templates built from them. It starts at $10,000.",
+      "answer": "A documented version of how your brand speaks: voice, messaging, story, customer personas and copy guidelines, plus a library of templates built from them. It starts at $10,300.",
       "category": "Services",
       "sourceUrl": "https://thescalingcompany.co/services/marketing-branding"
     },
     {
       "question": "Does the Brand Identity Kit include an AI clone?",
-      "answer": "No. An AI clone is a separate add-on that starts at $15,000, and it works best once your Brand Identity Kit is done.",
+      "answer": "No. An AI clone is a separate add-on that starts at $15,450, and it works best once your Brand Identity Kit is done.",
       "category": "Services",
       "sourceUrl": "https://thescalingcompany.co/services/marketing-branding"
     },
@@ -456,7 +467,7 @@
     },
     {
       "question": "Do the salespeople work for us or for you?",
-      "answer": "They work on commission for your company. We recruit and train them. If you want someone to manage them day to day, our fractional sales director does it for an additional $8,000 a month and reports to you weekly.",
+      "answer": "They work on commission for your company. We recruit and train them. If you want someone to manage them day to day, our fractional sales director does it for an additional $8,240 a month and reports to you weekly.",
       "category": "Services",
       "sourceUrl": "https://thescalingcompany.co/services/sales-acceleration"
     },
@@ -522,7 +533,7 @@
     },
     {
       "question": "What does The Scaling Company guarantee?",
-      "answer": "The Scaling Company guarantees its work on every engagement and fixes anything that does not match the signed scope at no cost. The Scaling Roadmap is guaranteed to identify at least $30,000 in growth opportunities, three times its fee. The Marketing and Sales Acceleration Systems carry a growth target written into each agreement, and if the client's team meets its commitments and the target is not reached, The Scaling Company keeps working with no monthly fee for up to six more months.",
+      "answer": "The Scaling Company guarantees its work on every engagement and fixes anything that does not match the signed scope at no cost. The Scaling Roadmap is guaranteed to identify at least $30,900 in growth opportunities, three times its fee. The Marketing and Sales Acceleration Systems carry a growth target written into each agreement, and if the client's team meets its commitments and the target is not reached, The Scaling Company keeps working with no monthly fee for up to six more months.",
       "category": "Guarantee and terms",
       "sourceUrl": "https://thescalingcompany.co/engagements"
     },
@@ -581,8 +592,62 @@
       "sourceUrl": "https://thescalingcompany.co/case-studies"
     },
     {
+      "question": "What is answer engine optimization?",
+      "answer": "Answer engine optimization, or AEO, is the work of making a business easy for AI tools such as ChatGPT, Perplexity and Google AI Overviews to find and describe correctly. It covers the facts on the business's own website, its listings and reviews, and data published in formats AI assistants can read.",
+      "category": "Answer Engine Optimization",
+      "sourceUrl": "https://thescalingcompany.co/services/answer-engine-optimization"
+    },
+    {
+      "question": "How do I get my business recommended by ChatGPT?",
+      "answer": "No one can guarantee that an AI tool will recommend a business, and anyone who promises it is guessing. What a business can control is whether AI tools find accurate, consistent and current information about it on its website, listings and other trusted sites. The Scaling Company checks what AI tools say about a business today, fixes the sources they rely on and reports what changes each month.",
+      "category": "Answer Engine Optimization",
+      "sourceUrl": "https://thescalingcompany.co/services/answer-engine-optimization"
+    },
+    {
+      "question": "What is an MCP server, and why would my business need one?",
+      "answer": "MCP stands for Model Context Protocol, an open standard that lets AI assistants and agents request information and take actions through a source they connect to. A business MCP server gives those tools a verified source for services, service areas, FAQs and contact details. A related emerging standard, WebMCP, is an early way for a website to offer actions such as booking or requesting a quote to AI agents that visit it. Neither changes how ChatGPT or Google rank businesses today. Both prepare a business for AI agents that look up, compare and book on a buyer's behalf.",
+      "category": "Answer Engine Optimization",
+      "sourceUrl": "https://thescalingcompany.co/services/answer-engine-optimization"
+    },
+    {
+      "question": "What is llms.txt?",
+      "answer": "llms.txt is a plain text file that summarizes a website for AI assistants and points to its key pages. Google has said Google Search ignores llms.txt and that it is fine to keep one for other services. Chrome's Lighthouse tool now checks for it as part of agent readiness. The Scaling Company includes it as a low-cost extra, not as the main lever.",
+      "category": "Answer Engine Optimization",
+      "sourceUrl": "https://thescalingcompany.co/services/answer-engine-optimization"
+    },
+    {
+      "question": "Who is Answer Engine Optimization for?",
+      "answer": "It is for owners of established businesses earning $350K to $5M a year whose buyers research and compare before they call, including service businesses, architects, real estate developers, family offices, hotels, boutique luxury shops, and coaches and speakers.",
+      "category": "Answer Engine Optimization",
+      "sourceUrl": "https://thescalingcompany.co/services/answer-engine-optimization"
+    },
+    {
+      "question": "How much does Answer Engine Optimization and MCP Server Setup cost?",
+      "answer": "There are two options. MCP Server Setup is $5,150 USD plus $515 a month, for owners who want their business ready for AI assistants and agents. Full AEO and MCP Setup is $8,240 USD plus $1,236 a month, and adds website structured data, answer-ready page updates, listing cleanup and monthly AI visibility reports. The first month is billed at checkout. Paid directory listings are not included.",
+      "category": "Answer Engine Optimization",
+      "sourceUrl": "https://thescalingcompany.co/services/answer-engine-optimization"
+    },
+    {
+      "question": "What do the monthly fees cover?",
+      "answer": "The $515 monthly fee keeps your services, pricing, offers and FAQs in sync across your live MCP server and AI feeds, and includes monthly AI citation checks. The $1,236 monthly fee for Full AEO and MCP Setup adds ongoing on-site schema and FAQ updates and monthly AI visibility monitoring. New monthly content stays separate under Marketing and Branding.",
+      "category": "Answer Engine Optimization",
+      "sourceUrl": "https://thescalingcompany.co/services/answer-engine-optimization"
+    },
+    {
+      "question": "Do I need to change my website?",
+      "answer": "Your design and pages stay as they are. The Scaling Company adds structured data in the background and builds the AI data feed alongside the site.",
+      "category": "Answer Engine Optimization",
+      "sourceUrl": "https://thescalingcompany.co/services/answer-engine-optimization"
+    },
+    {
+      "question": "How long until I see a change?",
+      "answer": "Listing and website fixes are live within about 30 days. AI tools refresh what they know on their own schedules, so changes in their answers can take weeks to months. The monthly report shows exactly what has changed.",
+      "category": "Answer Engine Optimization",
+      "sourceUrl": "https://thescalingcompany.co/services/answer-engine-optimization"
+    },
+    {
       "question": "What is The Scaling Intensive?",
-      "answer": "The Scaling Intensive is a 3-day, done-for-you business growth retreat run by The Scaling Company. Fifteen established business owners leave with a Scaling Roadmap, a complete brand identity and voice, professional photos and video, a 90-day content strategy and an AI Chief of Staff that carries out the work, valued at $77,500.",
+      "answer": "The Scaling Intensive is a 3-day, done-for-you business growth retreat run by The Scaling Company. Fifteen established business owners leave with a Scaling Roadmap, a complete brand identity and voice, professional photos and video, a 90-day content strategy and an AI Chief of Staff that carries out the work, valued at $79,825.",
       "category": "Services",
       "sourceUrl": "https://thescalingcompany.co/the-scaling-intensive"
     },
@@ -594,7 +659,7 @@
     },
     {
       "question": "How much does The Scaling Intensive cost?",
-      "answer": "A seat costs $25,000 USD, paid in full, in four payments or with a $5,000 deposit. The VIP seat costs $45,000 USD and adds a private whiteboard day, a private dinner and four quarterly accountability calls with the founders. Every payment is completed before the event.",
+      "answer": "A seat costs $25,750 USD, paid in full, in four payments or with a $5,150 deposit. The VIP seat costs $46,350 USD and adds a private whiteboard day, a private dinner and four quarterly accountability calls with the founders. Every payment is completed before the event.",
       "category": "Services",
       "sourceUrl": "https://thescalingcompany.co/the-scaling-intensive"
     }
@@ -665,6 +730,10 @@
     {
       "name": "Services",
       "url": "https://thescalingcompany.co/services"
+    },
+    {
+      "name": "Answer Engine Optimization",
+      "url": "https://thescalingcompany.co/services/answer-engine-optimization"
     },
     {
       "name": "Engagements and Pricing",
